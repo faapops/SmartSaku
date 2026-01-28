@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SmartSaku" parent="Theme.AppCompat.Light.DarkActionBar">
+
+        <item name="colorPrimary">@color/money_primary</item>
+        <item name="colorPrimaryDark">@color/money_primary</item>
+        <item name="colorAccent">@color/money_accent</item>
+
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+
+        <item name="titleTextColor">@color/white</item>
+
+        <item name="buttonStyle">@style/Widget.AppCompat.Button.Colored</item>
+    </style>
+
+    <style name="Theme.SmartSaku" parent="Base.Theme.SmartSaku" />
+</resources>
